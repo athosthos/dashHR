@@ -1,0 +1,21 @@
+model Model
+	culture: pt-BR
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: pt-BR
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation __PBI_TimeIntelligenceEnabled = 1
+
+annotation PBI_QueryOrder = ["BaseFuncionarios"]
+
+annotation PBI_ProTooling = ["DevMode"]
+
+ref table BaseFuncionarios
+ref table DateTableTemplate_490d4a2b-43b2-4bfb-bebc-3733221bcd1b
+ref table LocalDateTable_7c6beace-5c4a-42d0-8195-8d6880727733
+ref table LocalDateTable_6b935564-c50a-4e10-aacb-743e2dc8b18f
+
+ref cultureInfo pt-BR
+
